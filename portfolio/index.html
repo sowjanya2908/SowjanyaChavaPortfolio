@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sowjanya Chava — Software Developer</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="name">Sowjanya Chava</h1>
+      <p class="role">Software Developer</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Profile split: left image, right vertical links -->
+    <section class="profile-split">
+      <div class="photo" aria-hidden="false">
+        <!-- Using the user-provided profile image file (placed in portfolio/) -->
+        <div class="placeholder">SC</div>
+        <img id="profileImg" src="WhatsApp Image 2026-02-10 at 16.32.18.jpeg" alt="Sowjanya Chava profile">
+      </div>
+
+      <aside class="side-links">
+        <nav class="vertical-nav">
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="brief">
+          <p>I'm a software developer focused on building dependable web applications and delightful user experiences.</p>
+          <p class="cta">
+            <a class="btn" href="#projects">See projects</a>
+            <a class="btn ghost" href="#contact">Get in touch</a>
+          </p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="hero">
+      <h2>Hi — I'm Sowjanya.</h2>
+      <p>Welcome — scroll down to see selected work and contact details.</p>
+    </section>
+
+    <section id="projects" class="projects">
+      <h3>Selected Projects</h3>
+      <div class="grid">
+        <article class="card">
+          <h4>Project Alpha</h4>
+          <p>Full-stack app with REST APIs, authentication, and responsive UI.</p>
+          <p class="meta">Tech: React • Node.js • PostgreSQL</p>
+        </article>
+        <article class="card">
+          <h4>Project Beta</h4>
+          <p>Data processing pipeline with automation and monitoring.</p>
+          <p class="meta">Tech: Python • Kafka • Docker</p>
+        </article>
+        <article class="card">
+          <h4>Project Gamma</h4>
+          <p>Mobile-first web app with offline support and performance tuning.</p>
+          <p class="meta">Tech: PWA • TypeScript • Cloud</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <h3>About</h3>
+      <p>I build production-ready software with a focus on reliability, clean code, and developer ergonomics. I enjoy mentoring and collaborating across teams to deliver customer value.</p>
+      <ul class="skills">
+        <li>JavaScript / TypeScript</li>
+        <li>React / Next.js</li>
+        <li>Node.js / Python</li>
+        <li>Databases & Cloud</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="contact">
+      <h3>Contact</h3>
+      <p>Email: <a href="mailto:sowjichava5@gmail.com">sowjichava5@gmail.com</a></p>
+      <p>GitHub: <a href="https://github.com/sowjanya2908" target="_blank" rel="https://github.com/sowjanya2908">sowjanyachava</a></p>
+      <p>Resume: <a href="Sowjanya Chava-1 (1).docx" target="_blank">View Resume</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Sowjanya Chava — Built with care.</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script>
+    // profile image placeholder handling
+    (function(){
+      const img = document.getElementById('profileImg');
+      const photo = document.querySelector('.photo');
+      if(!img) return;
+      function setLoaded(){ photo.classList.add('loaded'); }
+      if(img.complete && img.naturalWidth > 0){ setLoaded(); }
+      else { img.addEventListener('load', setLoaded); }
+    })();
+  </script>
+</body>
+</html>
